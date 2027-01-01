@@ -110,7 +110,7 @@ dialog header{display:flex;justify-content:space-between;align-items:center;gap:
 #ui[data-paso$="2"]>.lab{animation:entra .36s .42s cubic-bezier(.2,.8,.2,1) both}#ui[data-paso$="2"]>.ln{animation:entra .2s .64s both}#ui[data-paso$="2"]>.txt{animation:entra .36s .1s both}
 #ui[data-paso$="1"]>.lab{animation:entra .36s .12s cubic-bezier(.2,.8,.2,1) both}#ui[data-paso$="1"]>:is(.ln,.orb,.pl){animation:entra .2s .32s both}#ui[data-paso$="1"]>.txt{animation:entra .36s .1s both}
 #ui[data-paso$="3"]>.hojaP{animation:pag .36s .14s cubic-bezier(.2,.8,.2,1) both;--px:60px}#ui[data-paso$="3"]>.txt{animation:pag .36s .26s cubic-bezier(.2,.8,.2,1) both;--px:24px}@keyframes pag{from{opacity:0;translate:var(--px) var(--py,0)}}
-.tab #ui[data-paso$="3"]>.hojaP,.tel #ui[data-paso$="3"]>.hojaP{--px:0px;--py:60px}.tel #ui[data-paso$="3"]>.txt{--px:0px}
+.tab #ui[data-paso$="3"]>.hojaP,.tel #ui[data-paso$="3"]>.hojaP{--px:0px;--py:60px}.tel #ui[data-paso$="3"]>.txt{--px:0px}.tel #ui[data-paso^="3"]>.sale{animation-duration:.11s}
 .tel #ui:is([data-paso$="1"],[data-paso$="2"])>.a:not(.ln):not(.orb){animation:entra .2s .1s both}.tel #ui[data-paso$="3"]>.a:not(.hojaP):not(.ln){animation:entra .3s .22s both}
 
 #ui[data-paso="13"]>.hojaP{animation-duration:.3s;animation-delay:0s}#ui[data-paso="13"]>.txt{animation-duration:.3s;animation-delay:.1s}
@@ -136,3 +136,12 @@ dialog.mapa{width:100vw}dialog.mapa .cu{display:flex;flex-direction:column;gap:1
 .sers{display:grid;grid-template-columns:1fr 1fr;gap:30px 36px;margin-top:22px}.sers h3{font:600 17px/23px var(--boton)}.gr2{font:500 30px/36px var(--titulo);margin-top:4px}.gr2 small{font:400 15px/20px var(--texto);margin-left:10px}.sers .cols{margin-top:8px}dialog .sers{grid-template-columns:1fr}.mac dialog .sers,.tab dialog .sers{grid-template-columns:1fr 1fr}
 .voces{margin-top:18px}.voces .op b{display:flex;justify-content:space-between;font:600 18px/24px var(--boton)}.voces .op b .s{font-weight:400;font-size:16px}
 .hi{padding:14px 0;border-top:1px solid var(--linea)}.hi p:not(.s){margin-top:4px;font-size:17px;line-height:25px}
+
+
+input[type=range]{accent-color:var(--foco);height:44px;margin-top:4px;cursor:pointer}input[type=range]:focus-visible{outline:2px solid var(--foco);outline-offset:2px}
+
+
+#kk{position:fixed;inset:0;pointer-events:none;z-index:40}#kk i,#ui kbd.kc{box-sizing:border-box;min-width:20px;height:20px;padding:0 5px;display:flex;align-items:center;justify-content:center;font:600 12px/1 var(--boton);font-style:normal;color:var(--tinta);background:var(--superficie);border:1px solid var(--azul-3);border-bottom-width:2px;border-radius:3px;white-space:nowrap;opacity:1;margin:0}
+#kk i{position:absolute;animation:kk .12s both}@keyframes kk{from{opacity:0}}#ui kbd.opt{margin-right:-38px;cursor:help}.kheld #ui kbd.opt{visibility:hidden}
+.mac #ui .btn kbd,.mac #ui .q kbd,.mac #hoja kbd{font:600 12px/16px var(--boton);border:1px solid transparent;border-bottom-width:2px;border-radius:3px;min-width:20px;text-align:center;padding:0 4px;margin-left:8px;box-sizing:border-box;transition:opacity .12s,border-color .12s}.kheld #ui .btn kbd,.kheld #ui .q kbd{opacity:1;border-color:currentColor}.kheld.ksel #ui [data-k=Enter] kbd{opacity:.35}
+.mac #ui a.lk[href="#/learn/study"]{margin-right:14px}@media(prefers-reduced-motion:reduce){#kk i{animation:none}}
